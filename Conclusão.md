@@ -1,0 +1,5 @@
+     Podemos concluir que o desenvolvimento desse projeto nos levou a superar desafios, desenvolvendo nossa capacidade de raciocínio e criatividade, pontos estes bastantes positivos para futuros bacharéis em Ciências e Tecnologia. Esse método avaliativo nos levou a aprender a trabalhar em grupo, dividir tarefas, assumir responsabilidades e apoiar os companheiros de equipe.
+
+     Os pontos supracitados levam a perceber os benefícios da mudança do método avaliativo, sendo esse tipo superior a uma prova convencional. Além disso, o projeto nos leva a pensar fora da caixa e ir além do aprendido em sala de aula, nos levando a explorar o mundo da programação; junto a isso a disponibilidade do professor em sempre sanar nossas dúvidas foi muito eficiente para o processo ensino-aprendizagem, corroborando também para desmistificação da barreira professor-aluno. 
+
+     Em contrapartida, mesmo em meio a tantos benefícios, a definição de um projeto único para a toda turma põe limites nessa exploração, acreditamos que, ao deixar a escolha em aberto, o método seria bem mais eficaz por permitir a autoavaliação dos discentes em relação às suas capacidades e deficiências.
