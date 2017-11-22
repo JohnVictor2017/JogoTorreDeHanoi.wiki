@@ -7,8 +7,17 @@
 ## Cronogramas das atividade realizadas
 
 <table>
-<th>Data</th>
+<th>
+
+<td>Data</td>
+<td>autor</td>
+<td>descrição</td>
+
+</th>
 <tr>
-<td> 21/11</td>
+<td> 21/10</td>
+<td>John</td>
+<td>desenhou as torres para jogar</td>
+
 </tr>
 </table>
