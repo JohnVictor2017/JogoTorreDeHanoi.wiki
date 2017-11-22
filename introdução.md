@@ -1,0 +1,2 @@
+O presente trabalho tem como objetivo principal mostrar as habilidades aprendidas durante a disciplina Lógica de Programação, levando os discentes a desenvolverem seu raciocínio lógico, bem como trabalhar em grupo. Para isso, foi escolhido o jogo Torre de Hanói, que foi desenvolvido em C++ — linguagem aprendida durante o curso. 
+	O jogo foi desenvolvido em quatro etapas: desenho da tela, implementação das funções, validação de ganhador e jogo multiplayer.
